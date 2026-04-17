@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Fink Pollo</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<header>
+    <img src="img/logo.png" alt="Logo Fink Pollo" width="120">
+    <h1>Fink Pollo</h1>
+    <p>Del galpón a tu mesa</p>
+
+    <nav>
+        <button onclick="mostrar('inicio')">Inicio</button>
+        <button onclick="mostrar('alimentacion')">Alimentación</button>
+        <button onclick="mostrar('peso')">Peso</button>
+        <button onclick="mostrar('ventas')">Ventas</button>
+        <button onclick="mostrar('reportes')">Reportes</button>
+    </nav>
+</header>
+
+<main>
+
+<section id="inicio" class="pantalla">
+    <h2>Bienvenido</h2>
+    <p>Sistema de gestión del criadero</p>
+</section>
+
+<section id="alimentacion" class="pantalla oculto">
+    <h2>Alimentación</h2>
+    <input id="alimento" type="number" placeholder="Cantidad">
+    <button onclick="registrar('alimento')">Registrar</button>
+    <button onclick="volver()">Volver</button>
+</section>
+
+<section id="peso" class="pantalla oculto">
+    <h2>Control de Peso</h2>
+    <input id="pesoInput" type="number" placeholder="Peso">
+    <button onclick="registrar('pesoInput')">Registrar</button>
+    <button onclick="volver()">Volver</button>
+</section>
+
+<section id="ventas" class="pantalla oculto">
+    <h2>Ventas</h2>
+    <input id="venta" type="number" placeholder="Cantidad">
+    <button onclick="registrar('venta')">Registrar</button>
+    <button onclick="volver()">Volver</button>
+</section>
+
+<section id="reportes" class="pantalla oculto">
+    <h2>Reportes</h2>
+    <p>Consulta de datos registrados</p>
+    <button onclick="verDatos()">Ver registros</button>
+    <button onclick="volver()">Volver</button>
+</section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>

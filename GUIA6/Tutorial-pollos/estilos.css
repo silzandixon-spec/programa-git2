@@ -1,0 +1,67 @@
+/* Estilo general */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: auto;
+    max-width: 900px;
+}
+
+/* Encabezado */
+header {
+    background-color: #ff9800;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Navegación */
+nav {
+    background-color: #fff3e0;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #e65100;
+}
+
+/* Efecto al pasar el mouse */
+nav a:hover {
+    color: #bf360c;
+    font-weight: bold;
+}
+
+/* Secciones */
+section {
+    background-color: white;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Imágenes */
+section img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+}
+
+/* Footer */
+footer {
+    background-color: #ff9800;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+}

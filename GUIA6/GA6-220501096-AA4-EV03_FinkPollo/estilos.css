@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+}
+
+/* HEADER */
+header {
+    background: #ffcc00;
+    padding: 20px;
+    text-align: center;
+}
+
+header img {
+    display: block;
+    margin: 0 auto;
+}
+
+header h1 {
+    margin: 10px 0 5px;
+}
+
+header p {
+    margin: 0 0 10px;
+    font-style: italic;
+}
+
+/* MENÚ */
+nav {
+    margin-top: 10px;
+}
+
+nav button {
+    padding: 12px 20px;
+    margin: 5px;
+    background: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* CONTENEDOR */
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+}
+
+/* TARJETAS */
+.pantalla {
+    background: white;
+    width: 400px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* INPUT */
+input {
+    width: 80%;
+    padding: 12px;
+    margin: 15px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* BOTONES INTERNOS */
+.pantalla button {
+    padding: 10px 15px;
+    margin: 5px;
+    background: #ff6600;
+    color: white;
+}
+
+/* OCULTO */
+.oculto {
+    display: none;
+}
